@@ -22,7 +22,7 @@
 主要和 Unreal Engine / C++ 打交道，做玩法、引擎生命周期与角色动画之间需要互相咬合的那一层；也把训练出来的模型接进编辑器与运行时。
 
 - **方向** — Gameplay、Engine、Animation、AI、Tools & Language 五条互相咬合。
-- **在做** — MotionWeaver、ZeroG、UnrealAgent，以及自己每天在用的 dsh-kit 和 pkg-installer。
+- **在做** — ZeroG、UnrealAgent，以及自己每天在用的 dsh-kit 和 pkg-installer。
 - **AI** — 动画模型进运行时（MotionWeaver）、游戏数据采集（Zing-0.5）、智能体进编辑器（UnrealAgent）。
 - **原则** — 实现与验证分开写，上游来源与个人增量分开写；AI 辅助完成的部分如实标注。
 - **交流** — [在本仓库提 Issue](https://github.com/Aceared0829/Aceared0829/issues)，或到各项目仓库的 Discussion。
@@ -35,7 +35,7 @@
 
 | 项目 | 做什么 | 状态 |
 |---|---|---|
-| [**MotionWeaver**](https://github.com/Aceared0829/MotionWeaver) | UE 动画数据、离散姿态训练，以及动画线程上的 GPU 推理 | 实验阶段 |
+| [**MotionWeaver**](https://github.com/Aceared0829/MotionWeaver) | UE 动画数据、离散姿态训练，以及动画线程上的 GPU 推理 | 实验失败，以后再研究 |
 | [**ZeroG**](https://github.com/Aceared0829/ZeroG) | UE 5.8 C++ 动作原型：GAS 战斗、武器连招、命中检测、Traversal | 原型 |
 | [**UnrealAgent**](https://github.com/Aceared0829/UnrealAgent) | 把 Codex / Cursor 的工作流接进 Unreal Editor：Slate、ACP、本机 MCP | Beta · MIT |
 | [**pkg-installer**](https://github.com/Aceared0829/pkg-installer) | Arch 上双击安装 .deb / .rpm / .AppImage / .flatpak，免 root，不污染 pacman | v2.2.0 |
@@ -50,4 +50,4 @@
 - **Issue / Discussion** — 具体实现、问题复现、设计取舍都欢迎在这些地方聊。
 - **合作** — 目前主要做 UE 的玩法、动画与工具链，也接 Linux 侧的小工具。
 
-<p align="center"><sub>最后更新 2026-11-18 &nbsp;·&nbsp; <a href="https://github.com/Aceared0829?tab=repositories">探索全部仓库</a></sub></p>
+<p align="center"><sub>最后更新 2026-11-28 &nbsp;·&nbsp; <a href="https://github.com/Aceared0829?tab=repositories">探索全部仓库</a></sub></p>
