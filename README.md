@@ -14,6 +14,8 @@
 <p align="center">
   <a href="#项目">项目</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#ai-开发工作流">AI 开发工作流</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#联系">联系</a>
 </p>
 
@@ -45,9 +47,17 @@
 
 `deepseek-harness` 是官方仓库的个人 fork，用来跑自建的 Windows 桌面端，插件部分在 dsh-kit。`Hybrid-Motion-Imitation` 目前仅 Fork，尚无个人实现。
 
+## AI 开发工作流
+
+我用 Codex 把项目方案、编码和代码审查交给三个角色。主 Agent 用我选的模型定方案。编码 Agent 先判断 Luna 和 Terra 哪个能胜任，再按速度与成本约 3:1 选模型，先把原型跑通，再处理明显的性能问题并补必要测试。Sol 以高推理强度独立审查架构、性能、运行链路和测试覆盖。
+
+需要 PR 时，我按模块和功能拆提交，集中到一个 PR。需要合并时，修复与复审都在同一个 PR 上完成，审查和仓库检查通过后再合并。
+
+在 Codex 中可以用 `$skill-installer` 从本仓库安装 `skills/plan-code-review`，再通过 `$plan-code-review` 显式调用。[查看技能源码](skills/plan-code-review/SKILL.md)
+
 ## 联系
 
 - **Issue / Discussion** — 具体实现、问题复现、设计取舍都欢迎在这些地方聊。
 - **合作** — 目前主要做 UE 的玩法、动画与工具链，也接 Linux 侧的小工具。
 
-<p align="center"><sub>最后更新 2026-11-28 &nbsp;·&nbsp; <a href="https://github.com/Aceared0829?tab=repositories">探索全部仓库</a></sub></p>
+<p align="center"><sub>最后更新 2026-11-30 &nbsp;·&nbsp; <a href="https://github.com/Aceared0829?tab=repositories">探索全部仓库</a></sub></p>
